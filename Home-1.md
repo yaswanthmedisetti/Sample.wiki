@@ -46,6 +46,7 @@ Step 7
 
 
 ls -al /dev/disk/by-uuid/ 
+![image](https://github.com/yaswanthmedisetti/Sample/assets/155810198/140c0055-5bf5-490b-bc89-996e5d78abbb)
 
  
 
