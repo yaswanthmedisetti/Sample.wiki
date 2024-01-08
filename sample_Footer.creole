@@ -1,4 +1,4 @@
-We now need to create security group for Node servers: 
+**We now need to create security group for Node servers**: 
 
 ![image](https://github.com/yaswanthmedisetti/Sample/assets/155810198/c4df6d46-5ecf-49b7-99eb-63279770c3aa)
 
@@ -17,7 +17,7 @@ We now need to create security group for Node servers:
 
 Instance Type (Step 2) 
 
-General Purpose, t3.medium (old m3.medium), 1 vCPUS, 3.75GB Memory, 1X4 SSD Storage,  
+General Purpose,** t3.medium** (old m3.medium), 1 vCPUS, 3.75GB Memory, 1X4 SSD Storage,  
 
 Configure Instance Details (Step 3) 
 
