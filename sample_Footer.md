@@ -336,19 +336,19 @@ export LOG_DIR=/apps/nodeapps/logs
 
 export MONGO_REPLICA_NAME=smartwinnrReplicaSet 
 
-export AWS_ACCESS_KEY=AKIAI6WCUWP2CHJ4FE5A 
+export AWS_ACCESS_KEY=
 
-export AWS_SECRET_KEY=1rl3IYugYvEzYVJMuLREBnStzDh5/64hfSznHaLA 
+export AWS_SECRET_KEY=
 
 export S3_BUCKET=smartwinnr.app.resource 
 
 export AWS_REGION=eu-west-1 
 
-export S3_MEDIA_BUCKET=swvideoelasticconvertorprod-source-1hzsjpkr9g6y7 
+export S3_MEDIA_BUCKET=
 
-export REDIS_HOST=redis.smartwinnr.com 
+export REDIS_HOST=
 
-export ES_HOST_URLS=172.31.27.100,172.31.43.63,172.31.11.13 
+export ES_HOST_URLS=
 
 export ES_USERNAME=elastic 
 
@@ -366,25 +366,25 @@ export NODE_ENV=production
 
 export productionUrl=ap-south-1.smartwinnr.com 
 
-export MONGOHQ_URL=mongodb://smartwinnr_rw:KQm3cLaRFsFI6meOt0jI@ip-172-31-21-26.ap-south-1.compute.internal:27017,ip-172-31-7-47.ap-south-1.compute.internal:27017,ip-172-31-6-72.ap-south-1.compute.internal:27017/smartwinnr_prd?authSource=admin 
+export MONGOHQ_URL=mongodb://smartwinnr_rw:XXXXXXXX@ip-172-31-21-26.ap-south-1.compute.internal:27017,ip-172-31-7-47.ap-south-1.compute.internal:27017,ip-172-31-6-72.ap-south-1.compute.internal:27017/smartwinnr_prd?authSource=admin 
 
 export LOG_DIR=/apps/nodeapps/logs 
 
 export MONGO_REPLICA_NAME=apsouthSmartwinnrReplicaSet 
 
-export AWS_ACCESS_KEY=AKIAI6WCUWP2CHJ4FE5A 
+export AWS_ACCESS_KEY=
 
-export AWS_SECRET_KEY=1rl3IYugYvEzYVJMuLREBnStzDh5/64hfSznHaLA 
+export AWS_SECRET_KEY=
 
-export S3_BUCKET=ap-south-1.smartwinnr.app.resource 
+export S3_BUCKET=
 
 export AWS_REGION=ap-south-1 
 
-export S3_MEDIA_BUCKET= apsouth1swvideoelasticconvertorprod-source-5r7anu3zku88 
+export S3_MEDIA_BUCKET=
 
-export REDIS_HOST=apsouth1redis.smartwinnr.com 
+export REDIS_HOST=
 
-export ES_HOST_URLS=72.31.27.112 
+export ES_HOST_URLS=
 
 export ES_USERNAME=elastic 
 
